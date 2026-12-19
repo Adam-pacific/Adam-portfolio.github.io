@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam Ahamed — AI Engineer</title>
+<meta name="claude:search" content="A single-page developer portfolio for an AI engineer: crisp white cards floating on a deep dark background. A rotating 3D neural network fills the dark hero, then white skill and project cards tilt on hover, a button opens the full CV in an overlay, and certifications and an education timeline lead to contact links. It resembles a polished modern personal landing page or visual resume site.">
+<style>
+:root{--cream:#f8f4ed;--cream2:#efe7da;--night:#120e0a;--night2:#1b1510;--ink:#191410;--inkm:#6d6155;--crm:#b3a596;--am:#c2680a;--amb:#f0a428;--cr:#c8341c;--lineL:rgba(25,20,16,.12);--lineD:rgba(240,164,40,.17);--mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;--sans:"Space Grotesk",Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:500;letter-spacing:-.022em;line-height:1.08}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--am)}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+section{position:relative;padding:clamp(76px,9vw,136px) 0}
+.dk,.dkbg{background:var(--night);color:var(--cream)}
+.dk .eyebrow,.dkbg .eyebrow{color:var(--amb)}
+.dkbg .head p{color:var(--crm)}
+.dom,.panel,.p{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+</head>
+<body>
+
+<style>
+#glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:1;left:0;top:0;margin:-210px 0 0 -210px;background:radial-gradient(circle,rgba(240,164,40,.16),rgba(200,52,28,.07) 44%,transparent 68%);opacity:0;transition:opacity .5s;will-change:transform}
+#bar{position:fixed;top:0;left:0;height:2px;width:0;z-index:99;background:linear-gradient(90deg,var(--amb),var(--cr))}
+nav{position:fixed;top:0;left:0;right:0;z-index:98;color:var(--cream);border-bottom:1px solid transparent;transition:border-color .45s,background .45s,color .45s,backdrop-filter .45s}
+nav.on{border-color:var(--lineD);background:rgba(18,14,10,.9);backdrop-filter:blur(16px)}
+.navin{display:flex;align-items:center;justify-content:space-between;padding:17px 0}
+.logo{font:500 15px/1 var(--mono);letter-spacing:.1em;display:flex;align-items:center;gap:9px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--amb);box-shadow:0 0 12px var(--amb);animation:p 2.4s ease-in-out infinite}
+
+@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
+.links{display:flex;gap:30px;font:400 13px/1 var(--mono);opacity:.72}
+.links a{position:relative;padding:4px 0;transition:opacity .3s}
+.links a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:currentColor;transition:width .35s}
+.links a:hover::after{width:100%}
+@media(max-width:820px){.links{display:none}}
+</style>
+<div id="glow"></div>
+<div id="bar"></div>
+<nav id="nav"><div class="wrap navin">
+  <span class="logo"><span class="dot"></span>ADAM_AHAMED</span>
+  <div class="links"><a href="#stack">stack</a><a href="#work">work</a><a href="#credentials">credentials</a><a href="#contact">contact</a></div>
+</div></nav>
+
+<style>
+#hero{min-height:100svh;display:flex;align-items:center;padding-top:104px;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.aura{position:absolute;border-radius:50%;filter:blur(100px);pointer-events:none}
+.a1{width:560px;height:560px;background:rgba(240,164,40,.17);top:-170px;right:-120px}
+.a2{width:470px;height:470px;background:rgba(200,52,28,.15);bottom:-190px;left:-130px}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(var(--lineD) 1px,transparent 1px),linear-gradient(90deg,var(--lineD) 1px,transparent 1px);background-size:68px 68px;mask-image:radial-gradient(ellipse 72% 62% at 50% 42%,#000 18%,transparent 76%);opacity:.5}
+.hc{position:relative;z-index:3}
+.tag{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:8px 16px;font:400 12px/1 var(--mono);color:var(--crm);margin-bottom:30px;background:rgba(27,21,16,.6);backdrop-filter:blur(14px);border:1px solid var(--lineD)}
+.tag b{color:#67e8a0;font-weight:400}
+h1{font-size:clamp(44px,8.6vw,100px);margin-bottom:24px}
+h1 .g{background:linear-gradient(100deg,var(--amb),var(--cr) 74%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{max-width:630px;color:var(--crm);font-size:clamp(15px,1.8vw,18px);margin-bottom:40px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:62px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:11px;font:500 14px/1 var(--mono);border:1px solid var(--lineD);background:transparent;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;transition:box-shadow .35s,border-color .35s,background .35s;will-change:transform}
+.b1{background:linear-gradient(100deg,var(--amb),var(--cr));color:#1a0f04;border-color:transparent}
+.b1:hover{box-shadow:0 12px 40px -10px rgba(240,164,40,.6)}
+.b2{color:var(--cream)}
+.b2:hover{border-color:var(--amb);background:rgba(240,164,40,.1)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:1px;background:var(--lineD);border-radius:15px;overflow:hidden}
+.st{background:rgba(27,21,16,.74);backdrop-filter:blur(14px);padding:21px 23px}
+.st b{display:block;font:500 clamp(25px,3.4vw,33px)/1 var(--sans);background:linear-gradient(100deg,var(--amb),var(--cr));-webkit-background-clip:text;background-clip:text;color:transparent}
+.st span{font:400 11px/1.4 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--crm);display:block;margin-top:9px}
+</style>
+<section id="hero" class="dk">
+  <div class="gridbg" data-par="0.12"></div><div class="aura a1" data-par="0.22"></div><div class="aura a2" data-par="0.16"></div>
+  <canvas id="gl"></canvas>
+  <div class="wrap hc">
+    <span class="tag"><b>&#9679;</b> Open to work</span>
+    <h1>F. A. Adam<br><span class="g">Ahamed</span></h1>
+    <p class="lede">I build LLM and agentic systems that make it to production &mdash; retrieval pipelines, autonomous agents, voice interfaces and the full-stack products wrapped around them. Computer Science at Lovely Professional University, shipping from Tamil Nadu, India.</p>
+    <div class="btns">
+      <a class="btn b1 mag" href="#work">View work &rarr;</a>
+      <button class="btn b2 mag" id="cvbtn" type="button">View CV</button>
+      <a class="btn b2 mag" href="#contact">Get in touch</a>
+    </div>
+    <div class="stats">
+      <div class="st"><b>1</b><span>Live product</span></div>
+      <div class="st"><b>150+</b><span>DSA problems</span></div>
+      <div class="st"><b>7</b><span>Skill domains</span></div>
+      <div class="st"><b>4</b><span>Certifications</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.head{max-width:700px;margin-bottom:56px}
+.head h2{font-size:clamp(31px,4.8vw,50px);margin:16px 0 18px}
+.head p{color:var(--inkm)}
+.dk .head p{color:var(--crm)}
+.domains{display:grid;grid-template-columns:repeat(auto-fit,minmax(304px,1fr));gap:18px;perspective:1100px}
+.dom{position:relative;background:#fff;border:1px solid var(--lineL);border-radius:17px;padding:27px;overflow:hidden;transform-style:preserve-3d;box-shadow:0 1px 2px rgba(25,20,16,.04);transition:border-color .4s,box-shadow .4s;will-change:transform}
+.dom::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(240,164,40,.14),transparent 62%);opacity:0;transition:opacity .4s}
+.dom:hover{border-color:rgba(194,104,10,.46);box-shadow:0 20px 48px -24px rgba(200,52,28,.42)}
+.dom:hover::before{opacity:1}
+.dh{display:flex;align-items:center;gap:12px;margin-bottom:6px;position:relative;transform:translateZ(26px)}
+.ix{width:35px;height:35px;flex:none;display:grid;place-items:center;border-radius:10px;border:1px solid var(--lineL);background:var(--cream2);font:500 13px/1 var(--mono);color:var(--am)}
+.dom h3{font-size:17px}
+.dom .sub{font:400 11px/1.4 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--inkm);margin:0 0 19px 47px;position:relative;transform:translateZ(18px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;position:relative;transform:translateZ(12px)}
+.tg{font:400 12.5px/1 var(--mono);padding:8px 12px;border-radius:8px;background:var(--cream2);border:1px solid transparent;color:#53483f;transition:color .25s,border-color .25s,background .25s}
+.tg:hover{color:var(--am);background:rgba(240,164,40,.16);border-color:rgba(194,104,10,.4)}
+</style>
+<section id="stack" class="dkbg">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">01 &mdash; Capabilities</span>
+      <h2>The stack I build with</h2>
+      <p>Seven domains, from model-level work through to the product that ships it. Every card tilts &mdash; move your pointer across them.</p>
+    </div>
+    <div class="domains">
+      <div class="dom tilt reveal"><div class="dh"><span class="ix">AI</span><h3>AI engineering</h3></div>
+        <p class="sub">LLM systems</p>
+        <div class="tags"><span class="tg">LangChain</span><span class="tg">LangGraph</span><span class="tg">RAG pipelines</span><span class="tg">Vector databases</span><span class="tg">Prompt engineering</span><span class="tg">Fine-tuning</span><span class="tg">Hugging Face</span><span class="tg">Model Context Protocol</span></div>
+      </div>
+      <div class="dom tilt reveal"><div class="dh"><span class="ix">AG</span><h3>Agentic AI</h3></div>
+        <p class="sub">Autonomous systems</p>
+        <div class="tags"><span class="tg">Multi-agent systems</span><span class="tg">Tool calling</span><span class="tg">Autonomous agents</span><span class="tg">CrewAI</span><span class="tg">AutoGen</span><span class="tg">Browser automation</span><span class="tg">Voice agents</span></div>
+      </div>
+      <div class="dom tilt reveal"><div class="dh"><span class="ix">ML</span><h3>Machine learning</h3></div>
+        <p class="sub">Models &amp; training</p>
+        <div class="tags"><span class="tg">Supervised learning</span><span class="tg">Unsupervised learning</span><span class="tg">Deep learning</span><span class="tg">NLP</span><span class="tg">Computer vision</span><span class="tg">scikit-learn</span></div>
+      </div>
+      <div class="dom tilt reveal"><div class="dh"><span class="ix">DS</span><h3>Data science</h3></div>
+        <p class="sub">Analysis &amp; experimentation</p>
+        <div class="tags"><span class="tg">Python</span><span class="tg">R</span><span class="tg">Pandas</span><span class="tg">NumPy</span><span class="tg">Statistical analysis</span><span class="tg">A/B testing</span></div>
+      </div>
+      <div class="dom tilt reveal"><div class="dh"><span class="ix">DA</span><h3>Data analytics</h3></div>
+        <p class="sub">Querying &amp; reporting</p>
+        <div class="tags"><span class="tg">SQL</span><span class="tg">PostgreSQL</span><span class="tg">Power BI</span><span class="tg">Excel</span><span class="tg">Seaborn</span><span class="tg">Matplotlib</span></div>
+      </div>
+      <div class="dom tilt reveal"><div class="dh"><span class="ix">AP</span><h3>App development</h3></div>
+        <p class="sub">Shipping products</p>
+        <div class="tags"><span class="tg">FastAPI</span><span class="tg">React</span><span class="tg">Next.js</span><span class="tg">JavaScript / TypeScript</span><span class="tg">Java</span><span class="tg">Cloud deployment</span></div>
+      </div>
+      <div class="dom tilt reveal"><div class="dh"><span class="ix">&gt;_</span><h3>Dev tooling</h3></div>
+        <p class="sub">Build &amp; delivery</p>
+        <div class="tags"><span class="tg">Claude Code</span><span class="tg">MCP servers</span><span class="tg">Docker</span><span class="tg">CI/CD</span><span class="tg">Git / GitHub</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;gap:20px;perspective:1400px}
+.p{position:relative;background:#fff;border:1px solid var(--lineL);border-radius:19px;box-shadow:0 1px 2px rgba(0,0,0,.05);padding:clamp(25px,4vw,42px);overflow:hidden;transform-style:preserve-3d;transition:border-color .4s,box-shadow .4s;will-change:transform}
+.p:hover{border-color:rgba(194,104,10,.5);box-shadow:0 26px 64px -26px rgba(240,164,40,.45)}
+.p::after{content:"";position:absolute;top:0;right:0;width:300px;height:300px;background:radial-gradient(circle,rgba(240,164,40,.16),transparent 66%);pointer-events:none}
+.ptop{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:19px;position:relative;transform:translateZ(30px)}
+.live{display:inline-flex;align-items:center;gap:7px;font:400 11px/1 var(--mono);letter-spacing:.15em;text-transform:uppercase;color:#15803d;border:1px solid rgba(21,128,61,.32);background:rgba(21,128,61,.09);padding:6px 12px;border-radius:999px}
+.live i{width:6px;height:6px;border-radius:50%;background:#15803d;animation:p 2s ease-in-out infinite}
+.pdate{font:400 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--inkm);margin-left:auto}
+.p h3{font-size:clamp(23px,3.6vw,34px);margin-bottom:13px;position:relative;transform:translateZ(26px)}
+.p .desc{color:var(--inkm);max-width:74ch;margin-bottom:26px;position:relative;transform:translateZ(16px)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:13px;margin-bottom:28px;position:relative;transform:translateZ(12px)}
+.f{border-left:2px solid var(--am);padding:2px 0 2px 14px}
+.f.hi{border-left-color:var(--cr)}
+.f.hi b{color:var(--cr)}
+.f b{display:block;font:500 13.5px/1.4 var(--sans)}
+.f span{font-size:12.5px;color:var(--inkm)}
+.pbot{display:flex;flex-wrap:wrap;align-items:center;gap:10px;position:relative;transform:translateZ(10px)}
+.st-link{margin-left:auto;font:500 13px/1 var(--mono);color:var(--am);display:inline-flex;gap:7px;align-items:center;border-bottom:1px solid transparent;padding-bottom:3px;transition:border-color .3s,gap .3s}
+.st-link:hover{border-color:var(--am);gap:12px}
+</style>
+<section id="work" class="dkbg">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">02 &mdash; Selected work</span>
+      <h2>Things I have shipped</h2>
+      <p>Production systems and applied LLM builds, with the problem each one solves.</p>
+    </div>
+    <div class="proj">
+      <article class="p tilt reveal">
+        <div class="ptop"><span class="live"><i></i>Live in production</span><span class="pdate">2026</span></div>
+        <h3>FRAII Clinic OS</h3>
+        <p class="desc">A digital OPD management system for outpatient clinics, running end to end: token series for the queue, vitals capture, payments, prescriptions and pharmacy dispense. Doctors dictate prescriptions out loud and an AI voice Rx layer transcribes the speech and turns it into a structured prescription &mdash; so a consultation gets written up without anyone typing. Built mobile-first, so front desk, doctors and pharmacists all work from the same record instead of paper.</p>
+        <div class="feat">
+          <div class="f hi"><b>AI voice Rx</b><span>Spoken prescriptions, structured output</span></div>
+          <div class="f"><b>Token series</b><span>Queue control for the OPD desk</span></div>
+          <div class="f"><b>Vitals &amp; prescriptions</b><span>Structured clinical capture</span></div>
+          <div class="f"><b>Payments</b><span>Billing tied to each visit</span></div>
+          <div class="f"><b>Pharmacy dispense</b><span>Stock movement on dispense</span></div>
+        </div>
+        <div class="pbot">
+          <span class="tg">FastAPI</span><span class="tg">React</span><span class="tg">PostgreSQL</span><span class="tg">Speech-to-text</span><span class="tg">Render</span>
+          <a class="st-link" href="https://fraii-clinic-os.onrender.com" target="_blank" rel="noopener">Open live site &rarr;</a>
+        </div>
+      </article>
+      <article class="p tilt reveal">
+        <div class="ptop"><span class="pdate">Jun 2025 &ndash; Jul 2025</span></div>
+        <h3>AI-powered document chatbot</h3>
+        <p class="desc">A retrieval-augmented chatbot that answers natural-language questions against a user's own documents. Embeddings drive semantic search over a vector store, so answers are grounded in the source material rather than invented &mdash; cutting manual search time by roughly 70%.</p>
+        <div class="feat">
+          <div class="f"><b>RAG pipeline</b><span>Chunking, embeddings, retrieval</span></div>
+          <div class="f"><b>Vector search</b><span>Pinecone and FAISS indexes</span></div>
+          <div class="f"><b>Grounded answers</b><span>Context pulled per query</span></div>
+          <div class="f"><b>REST integration</b><span>Deployed for live use</span></div>
+        </div>
+        <div class="pbot">
+          <span class="tg">LangChain</span><span class="tg">OpenAI / Groq</span><span class="tg">Pinecone</span><span class="tg">FAISS</span><span class="tg">Streamlit</span>
+          <a class="st-link" href="https://github.com/Adam-pacific/" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:880px){.cols{grid-template-columns:1fr}}
+.panel{background:#fff;color:var(--ink);border:1px solid var(--lineL);border-radius:17px;padding:29px;box-shadow:0 1px 2px rgba(25,20,16,.04)}
+.panel h3{font-size:18px;margin-bottom:4px}
+.panel .sub2{font:400 11px/1 var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--am);margin-bottom:25px}
+.row{display:flex;gap:14px;padding:15px 0;border-top:1px solid var(--lineL)}
+.row:first-of-type{border-top:0;padding-top:0}
+.row .mk{width:7px;height:7px;border-radius:50%;background:var(--cr);margin-top:8px;flex:none}
+.row b{display:block;font-weight:500;font-size:14.5px}
+.row span{font:400 12px/1.5 var(--mono);color:var(--inkm)}
+.tl{position:relative;padding-left:27px}
+.tl::before{content:"";position:absolute;left:3px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--am),var(--cr),transparent)}
+.ev{position:relative;padding-bottom:27px}
+.ev:last-child{padding-bottom:0}
+.ev::before{content:"";position:absolute;left:-27px;top:6px;width:9px;height:9px;border-radius:50%;background:#fff;border:1.5px solid var(--am)}
+.ev b{display:block;font-weight:500;font-size:15px}
+.ev .yr{font:400 11.5px/1 var(--mono);letter-spacing:.1em;color:var(--am);margin:5px 0 6px;display:block}
+.ev p{font-size:13.5px;color:var(--inkm)}
+</style>
+<section id="credentials" class="dkbg">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">03 &mdash; Background</span>
+      <h2>Training &amp; credentials</h2>
+      <p>Where the fundamentals came from.</p>
+    </div>
+    <div class="cols">
+      <div class="panel reveal">
+        <h3>Certifications</h3>
+        <p class="sub2">Verified coursework</p>
+        <div class="row"><span class="mk"></span><div><b>Introduction to Gen AI</b><span>Coursera &middot; Dec 2024</span></div></div>
+        <div class="row"><span class="mk"></span><div><b>Supervised Machine Learning: Regression and Classification</b><span>Coursera &middot; Nov 2024</span></div></div>
+        <div class="row"><span class="mk"></span><div><b>Cloud Computing</b><span>NPTEL Online Certification &middot; Oct 2024</span></div></div>
+        <div class="row"><span class="mk"></span><div><b>Introduction to Data Structures (Java)</b><span>Udemy &middot; Nov 2023</span></div></div>
+        <div class="row"><span class="mk"></span><div><b>Summer Training in Data Structures &amp; Algorithms</b><span>GeeksforGeeks &middot; May &ndash; Jul 2024 &middot; 150+ problems on LeetCode and HackerRank</span></div></div>
+      </div>
+      <div class="panel reveal">
+        <h3>Education</h3>
+        <p class="sub2">Academic record</p>
+        <div class="tl">
+          <div class="ev"><b>Lovely Professional University</b><span class="yr">2022 &mdash; present &middot; Jalandhar, Punjab</span><p>B.Tech, Computer Science and Engineering &middot; CGPA 7.13</p></div>
+          <div class="ev"><b>Silver Jubilee School</b><span class="yr">2019 &mdash; 2021 &middot; Mayiladuthurai</span><p>Intermediate &middot; 87.7%</p></div>
+          <div class="ev"><b>Raj School</b><span class="yr">2018 &mdash; 2019 &middot; Mayiladuthurai</span><p>Matriculation &middot; 87%</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{overflow:hidden}
+.cta{position:relative;text-align:center}
+.cta h2{font-size:clamp(29px,5.2vw,50px);margin-bottom:16px;position:relative}
+.cta p{color:var(--crm);max-width:540px;margin:0 auto 36px;position:relative}
+.ctaglow{position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:620px;height:420px;border-radius:50%;filter:blur(100px);background:rgba(240,164,40,.17);pointer-events:none}
+.cl{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;position:relative}
+.cl a{display:inline-flex;align-items:center;gap:9px;padding:14px 23px;border:1px solid var(--lineD);border-radius:11px;font:500 13.5px/1 var(--mono);background:rgba(27,21,16,.72);transition:border-color .3s,color .3s,background .3s;will-change:transform}
+.cl a:hover{border-color:var(--amb);color:var(--amb);background:rgba(240,164,40,.1)}
+footer{border-top:1px solid var(--lineD);margin-top:clamp(62px,8vw,100px);padding:29px 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font:400 12px/1.6 var(--mono);color:var(--crm)}
+</style>
+<section id="contact" class="dk">
+  <div class="ctaglow"></div>
+  <div class="wrap">
+    <div class="cta reveal">
+      <span class="eyebrow">04 &mdash; Contact</span>
+      <h2>Let's build something</h2>
+      <p>Open to AI engineer, ML and app development roles. The fastest way to reach me is email.</p>
+      <div class="cl">
+        <a class="mag" href="mailto:adamahamed953@gmail.com">adamahamed953@gmail.com</a>
+        <a class="mag" href="tel:+919600675832">+91 96006 75832</a>
+        <a class="mag" href="https://www.linkedin.com/in/adam-ahamed/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="mag" href="https://github.com/Adam-pacific/" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <footer>
+      <span>F. A. Adam Ahamed &middot; Mayiladuthurai, Tamil Nadu 609001</span>
+      <span>Built with care &middot; 2026</span>
+    </footer>
+  </div>
+</section>
+
+
+<style>
+#cvwrap{position:fixed;inset:0;z-index:200;display:none;align-items:flex-start;justify-content:center;padding:24px 16px;overflow-y:auto;background:rgba(10,7,5,.78);backdrop-filter:blur(8px)}
+#cvwrap.open{display:flex}
+.sheet{position:relative;width:min(820px,100%);background:#fff;color:#000;border-radius:14px;padding:clamp(26px,4.4vw,52px);font:400 14px/1.45 var(--sans);box-shadow:0 40px 100px -30px rgba(0,0,0,.7)}
+.sheet h3{text-align:center;font-size:25px;font-weight:700;letter-spacing:.2px;margin-bottom:3px;color:#000}
+.cvloc{text-align:center;font-size:12.5px;color:#333;margin-bottom:18px}
+.cvtop{display:flex;justify-content:space-between;gap:16px;font:400 12.5px/1.5 var(--mono);color:#333;flex-wrap:wrap}
+.cvtop .r{text-align:right;padding-right:34px}
+.sheet h4{font-size:13.5px;font-weight:700;letter-spacing:1.1px;border-bottom:1.5px solid #000;padding-bottom:4px;margin:22px 0 10px;color:#000}
+.cvj{margin-bottom:13px}
+.cvjh{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.cvjt{font-size:14.5px;font-weight:700}
+.cvjt i{font-weight:400;font-style:normal;color:#333}
+.cvjd{font:400 12px/1 var(--mono);color:#444;white-space:nowrap}
+.sheet ul{margin:5px 0 0 18px}
+.sheet li{margin-bottom:3px;font-size:13.5px;color:#1a1a1a}
+.cvsk{margin-bottom:5px;font-size:13.5px;color:#1a1a1a}
+.cvsk b{font-weight:700;color:#000}
+.cvrow{display:flex;justify-content:space-between;gap:14px;font-size:13.5px;margin-bottom:3px;flex-wrap:wrap}
+.cvrow span{font:400 12px/1.6 var(--mono);color:#444;white-space:nowrap}
+.cved{display:flex;justify-content:space-between;gap:14px;margin-bottom:9px;flex-wrap:wrap}
+.cved b{font-size:14.5px}
+.cved .s{font-size:13.5px;color:#1a1a1a}
+.cved .r{text-align:right;font:400 12px/1.6 var(--mono);color:#444}
+#cvx{position:sticky;top:0;float:right;margin:-8px -8px 0 0;width:36px;height:36px;border-radius:50%;border:1px solid rgba(0,0,0,.18);background:#fff;color:#000;font:400 19px/1 var(--sans);cursor:pointer;z-index:2}
+#cvx:hover{background:#f0ece6}
+@media(max-width:620px){.cvtop .r{text-align:left}}
+</style>
+<div id="cvwrap" role="dialog" aria-modal="true" aria-label="Curriculum vitae">
+  <div class="sheet">
+    <button id="cvx" type="button" aria-label="Close CV">&times;</button>
+    <div class="cvtop"><div>9600675832<br>adamahamed953@gmail.com</div><div class="r">linkedin.com/in/adam-ahamed<br>github.com/Adam-pacific</div></div>
+    <h3>F. A. Adam Ahamed</h3>
+    <div class="cvloc">Mayiladuthurai, Tamil Nadu, 609001</div>
+
+    <h4>SUMMARY</h4>
+    <p style="font-size:13.5px;color:#1a1a1a">AI engineer building LLM and agentic systems that reach production &mdash; retrieval-augmented pipelines, autonomous and voice-driven agents, and the full-stack applications around them. Computer Science undergraduate with a live healthcare product in daily use, a grounding in classical machine learning and statistics, and the application-development skills to ship a model as a working product.</p>
+
+    <h4>PROJECTS</h4>
+    <div class="cvj">
+      <div class="cvjh"><span class="cvjt">FRAII Clinic OS <i>| FastAPI, React, PostgreSQL, Speech-to-Text, Render</i></span><span class="cvjd">2026</span></div>
+      <ul>
+        <li>Built and deployed a digital OPD management system covering the full outpatient workflow &mdash; token series for queue control, vitals capture, payments, prescriptions and pharmacy dispense &mdash; currently live in production.</li>
+        <li>Engineered an AI voice Rx layer that transcribes a doctor's spoken prescription and converts it into a structured, machine-readable prescription, removing manual typing from the consultation.</li>
+      </ul>
+    </div>
+    <div class="cvj">
+      <div class="cvjh"><span class="cvjt">AI-Powered Document Chatbot <i>| LangChain, OpenAI/GPT, Pinecone/FAISS, Streamlit</i></span><span class="cvjd">Jun 2025 &ndash; Jul 2025</span></div>
+      <ul>
+        <li>Engineered an LLM-powered RAG chatbot using LangChain, OpenAI/Groq, Pinecone and FAISS, enabling natural language document queries and reducing manual search time by 70%.</li>
+        <li>Integrated Pinecone and FAISS vector databases to ensure fast and accurate context retrieval, and exposed the system over REST APIs on a deployed Streamlit interface.</li>
+      </ul>
+    </div>
+    <div class="cvj">
+      <div class="cvjh"><span class="cvjt">AI Analyst with Voice &amp; Self-Healing Capabilities <i>| Python, Streamlit, Selenium</i></span><span class="cvjd">May 2025 &ndash; Jun 2025</span></div>
+      <ul>
+        <li>Engineered a self-healing AI agent that automatically detects and resolves missing or inconsistent data using intelligent heuristics such as mean imputation and fallback values.</li>
+        <li>Enabled multilingual voice interaction using Whisper and Google Speech Recognition for input and gTTS for output.</li>
+        <li>Designed a smart memory architecture to persist user uploads, fixes and conversation history, and implemented web automation modules with Selenium for browser-based task execution.</li>
+      </ul>
+    </div>
+
+    <h4>TECHNICAL SKILLS</h4>
+    <div class="cvsk"><b>Languages:</b> Python, Java, R, JavaScript, TypeScript, SQL</div>
+    <div class="cvsk"><b>AI &amp; LLM Frameworks:</b> LangChain, LangGraph, Hugging Face, Transformers, Groq API, OpenAI API, Model Context Protocol, RAG systems, prompt engineering, model fine-tuning</div>
+    <div class="cvsk"><b>Agentic AI:</b> Multi-agent systems, tool and function calling, autonomous agents, CrewAI, AutoGen, agent memory architectures, voice agents, Selenium browser automation</div>
+    <div class="cvsk"><b>Machine Learning:</b> Supervised &amp; unsupervised learning, deep learning, NLP, computer vision, scikit-learn, model evaluation</div>
+    <div class="cvsk"><b>Databases &amp; Vector Stores:</b> MySQL, PostgreSQL, Oracle, Pinecone, FAISS, ChromaDB</div>
+    <div class="cvsk"><b>Data Science &amp; Visualization:</b> Pandas, NumPy, statistical analysis, A/B testing, Tableau, Power BI, Seaborn, Matplotlib, Excel</div>
+    <div class="cvsk"><b>App Development &amp; Tooling:</b> FastAPI, Streamlit, React, Next.js, REST APIs, Docker, CI/CD, Git &amp; GitHub, Claude Code, MCP servers, cloud deployment (Render)</div>
+
+    <h4>TRAINING</h4>
+    <div class="cvj">
+      <div class="cvjh"><span class="cvjt">Summer Training in Data Structures &amp; Algorithms <i>| GeeksforGeeks</i></span><span class="cvjd">May 2024 &ndash; Jul 2024</span></div>
+      <ul>
+        <li>Completed an intensive programme covering core and advanced DSA topics.</li>
+        <li>Solved 150+ coding problems using real-world problem-solving techniques on LeetCode and HackerRank.</li>
+      </ul>
+    </div>
+
+    <h4>CERTIFICATES AND CERTIFICATION</h4>
+    <div class="cvrow"><b>Introduction to Gen AI by Coursera</b><span>Dec 2024</span></div>
+    <div class="cvrow"><b>Supervised Machine Learning: Regression and Classification by Coursera</b><span>Nov 2024</span></div>
+    <div class="cvrow"><b>Cloud Computing by NPTEL Online Certification</b><span>Oct 2024</span></div>
+    <div class="cvrow"><b>Introduction to Data Structure &mdash; Self-Paced (Java) by Udemy</b><span>Nov 2023</span></div>
+
+    <h4>EDUCATION</h4>
+    <div class="cved"><div><b>Lovely Professional University</b><div class="s">Computer Science and Engineering &mdash; CGPA: 7.13</div></div><div class="r">Since 2022<br>Jalandhar, Punjab</div></div>
+    <div class="cved"><div><b>Silver Jubilee School</b><div class="s">Intermediate; Percentage: 87.7%</div></div><div class="r">2019 &ndash; 2021<br>Mayiladuthurai, Tamil Nadu</div></div>
+    <div class="cved"><div><b>Raj School</b><div class="s">Matriculation; Percentage: 87%</div></div><div class="r">2018 &ndash; 2019<br>Mayiladuthurai, Tamil Nadu</div></div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var nav=document.getElementById('nav'),bar=document.getElementById('bar'),hero=document.getElementById('hero');
+  var pars=[].slice.call(document.querySelectorAll('[data-par]'));
+  function onScroll(){
+    var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?Math.min(100,y/h*100):0)+'%';
+    nav.classList.toggle('on',y>hero.offsetHeight-90);
+    if(!reduce)pars.forEach(function(el){el.style.transform='translate3d(0,'+(y*parseFloat(el.dataset.par)).toFixed(1)+'px,0)';});
+  }
+  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.1,rootMargin:'0px 0px -7%'});
+  document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%4*80)+'ms';io.observe(el);});
+
+  var fine=matchMedia('(pointer:fine)').matches;
+  var glow=document.getElementById('glow');
+  if(fine&&!reduce){
+    var gx=0,gy=0,tx=0,ty=0;
+    addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY;glow.style.opacity=1;},{passive:true});
+    (function f(){gx+=(tx-gx)*.12;gy+=(ty-gy)*.12;glow.style.transform='translate3d('+gx.toFixed(1)+'px,'+gy.toFixed(1)+'px,0)';requestAnimationFrame(f);})();
+  }
+
+  if(fine&&!reduce)document.querySelectorAll('.tilt').forEach(function(c){
+    c.addEventListener('pointermove',function(e){
+      var r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+      c.style.setProperty('--mx',(px*100)+'%');c.style.setProperty('--my',(py*100)+'%');
+      c.style.transform='rotateY('+((px-.5)*9).toFixed(2)+'deg) rotateX('+((.5-py)*9).toFixed(2)+'deg) translateZ(14px)';
+      c.style.transition='transform .1s linear,border-color .4s,box-shadow .4s';
+    });
+    c.addEventListener('pointerleave',function(){
+      c.style.transition='transform .7s cubic-bezier(.16,1,.3,1),border-color .4s,box-shadow .4s';
+      c.style.transform='';
+    });
+  });
+
+  if(fine&&!reduce)document.querySelectorAll('.mag').forEach(function(b){
+    b.addEventListener('pointermove',function(e){
+      var r=b.getBoundingClientRect();
+      b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.26).toFixed(1)+'px,'+((e.clientY-r.top-r.height/2)*.4).toFixed(1)+'px)';
+      b.style.transition='transform .1s linear,box-shadow .35s,border-color .35s,background .35s';
+    });
+    b.addEventListener('pointerleave',function(){
+      b.style.transition='transform .6s cubic-bezier(.16,1,.3,1),box-shadow .35s,border-color .35s,background .35s';
+      b.style.transform='';
+    });
+  });
+
+
+  var cvw=document.getElementById('cvwrap'),cvb=document.getElementById('cvbtn'),cvx=document.getElementById('cvx');
+  function openCV(){cvw.classList.add('open');document.body.style.overflow='hidden';cvx.focus();}
+  function closeCV(){cvw.classList.remove('open');document.body.style.overflow='';cvb.focus();}
+  cvb.addEventListener('click',openCV);
+  cvx.addEventListener('click',closeCV);
+  cvw.addEventListener('click',function(e){if(e.target===cvw)closeCV();});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&cvw.classList.contains('open'))closeCV();});
+
+  var cv=document.getElementById('gl');
+  if(window.THREE&&!reduce){
+    var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(58,1,1,2000),
+        rn=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+    rn.setPixelRatio(Math.min(devicePixelRatio,2));
+    cam.position.z=330;
+    var grp=new THREE.Group();sc.add(grp);
+    var N=innerWidth<760?60:100,R=170,pos=[],vs=[];
+    for(var i=0;i<N;i++){
+      var u=Math.random()*2-1,th=Math.random()*Math.PI*2,s=Math.sqrt(1-u*u),rr=R*Math.cbrt(Math.random()*.75+.25);
+      pos.push(new THREE.Vector3(rr*s*Math.cos(th),rr*s*Math.sin(th),rr*u));
+      vs.push(new THREE.Vector3((Math.random()-.5)*.17,(Math.random()-.5)*.17,(Math.random()-.5)*.17));
+    }
+    var pg=new THREE.BufferGeometry(),pa=new Float32Array(N*3);
+    pg.setAttribute('position',new THREE.BufferAttribute(pa,3));
+    grp.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0xf0a428,size:3.6,transparent:true,opacity:.95,sizeAttenuation:true})));
+    var lg=new THREE.BufferGeometry(),la=new Float32Array(N*N*3);
+    lg.setAttribute('position',new THREE.BufferAttribute(la,3));
+    grp.add(new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:0xc8341c,transparent:true,opacity:.3})));
+    var mx=0,my=0;
+    if(fine)addEventListener('pointermove',function(e){mx=(e.clientX/innerWidth-.5);my=(e.clientY/innerHeight-.5);},{passive:true});
+    function fit(){var w=cv.clientWidth,h=cv.clientHeight;rn.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+    fit();addEventListener('resize',fit);
+    var vis=true;
+    new IntersectionObserver(function(e){vis=e[0].isIntersecting;}).observe(hero);
+    (function loop(){
+      requestAnimationFrame(loop);
+      if(!vis)return;
+      var k=0;
+      for(var i=0;i<N;i++){
+        var p=pos[i];p.add(vs[i]);
+        if(p.length()>R){p.setLength(R);vs[i].reflect(p.clone().normalize()).negate();}
+        pa[i*3]=p.x;pa[i*3+1]=p.y;pa[i*3+2]=p.z;
+        for(var j=i+1;j<N;j++){
+          var q=pos[j];
+          if(p.distanceTo(q)<62){la[k++]=p.x;la[k++]=p.y;la[k++]=p.z;la[k++]=q.x;la[k++]=q.y;la[k++]=q.z;}
+        }
+      }
+      pg.attributes.position.needsUpdate=true;
+      lg.setDrawRange(0,k/3);lg.attributes.position.needsUpdate=true;
+      grp.rotation.y+=.0017;grp.rotation.x+=.0007;
+      cam.position.x+=(mx*110-cam.position.x)*.045;
+      cam.position.y+=(-my*80-cam.position.y)*.045;
+      cam.lookAt(0,0,0);
+      rn.render(sc,cam);
+    })();
+  }
+})();
+</script>
+</body>
+</html>
